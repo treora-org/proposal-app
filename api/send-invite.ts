@@ -2,7 +2,7 @@ import type { VercelRequest, VercelResponse } from "@vercel/node";
 import { createEvent, type EventAttributes } from "ics";
 import { Resend } from "resend";
 
-const TO = process.env.INVITE_TO || "ankusharyan4@gmail.com";
+const TO = process.env.INVITE_TO || "treora.admin@gmail.com";
 const FROM = process.env.INVITE_FROM || "Proposal <onboarding@resend.dev>";
 
 type Body = {
