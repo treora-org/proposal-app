@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/floatinghearts.tsx","./src/components/heartbutton.tsx","./src/components/pageshell.tsx","./src/context/proposalcontext.tsx","./src/lib/datetime.ts","./src/pages/done.tsx","./src/pages/food.tsx","./src/pages/proposal.tsx","./src/pages/surprise.tsx","./src/pages/when.tsx"],"version":"5.9.3"}
